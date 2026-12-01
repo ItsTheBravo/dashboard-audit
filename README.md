@@ -2,6 +2,13 @@
 
 A read-only audit tool for Power BI workspaces. It runs the same checks on every semantic model and report in scope, writes the evidence and a list of findings, and builds a findings workbook, so a BI developer can see what is wrong, what has been fixed since last run and what is a deliberately agreed exception. This is an anonymised copy of a real work project: client and workspace names are placeholders, the workspace IDs are zeros, and there are no run outputs.
 
+![The findings workbook's Summary sheet: open findings by dashboard and by check](docs/img/audit-summary.png)
+
+![The Findings sheet: each finding with its evidence; agreed and fixed ones greyed](docs/img/audit-findings.png)
+
+*The findings workbook built by `audit_workbook.py` from a synthetic run: twelve made-up findings across three
+placeholder clients, using the audit's real checks (`py make_demo_run.py`). No finding comes from a real workspace.*
+
 ## Approach
 
 - **Read-only by design:** only GET calls, DAX `executeQueries` and `getDefinition`. Nothing in the service changes, and sign-in is silent from a cached token.

@@ -6,3 +6,4 @@ runs/
 .env
 msal_cache.bin
 *.zip
+demo/
