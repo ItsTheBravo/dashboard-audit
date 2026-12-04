@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1278 330" width="1278" height="330" role="img" aria-label="A read-only audit: the same checks every run, findings in one workbook" font-family="Segoe UI, system-ui, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa5b4"/></marker></defs>
+<rect width="1278" height="330" fill="#ffffff"/>
+<text x="24" y="34" font-size="18" font-weight="600" fill="#1b2430">A read-only audit: the same checks every run, findings in one workbook</text>
+<rect x="24" y="136.0" width="190" height="56" rx="8" fill="#f4f7fb" stroke="#2457a6" stroke-width="1.6"/>
+<text x="36" y="159.0" font-size="13" font-weight="600" fill="#1b2430">Power BI service</text>
+<text x="36" y="178.0" font-size="11" fill="#5b6675">GET, executeQueries, definitions</text>
+<rect x="284" y="136.0" width="190" height="56" rx="8" fill="#f4f7fb" stroke="#9aa5b4" stroke-width="1"/>
+<text x="296" y="159.0" font-size="13" font-weight="600" fill="#1b2430">Evidence</text>
+<text x="296" y="178.0" font-size="11" fill="#5b6675">refreshes, models, report pages</text>
+<rect x="544" y="136.0" width="190" height="56" rx="8" fill="#f4f7fb" stroke="#9aa5b4" stroke-width="1"/>
+<text x="556" y="159.0" font-size="13" font-weight="600" fill="#1b2430">Checks</text>
+<text x="556" y="178.0" font-size="11" fill="#5b6675">audit_checks.py, tested</text>
+<rect x="544" y="64.0" width="190" height="56" rx="8" fill="#f4f7fb" stroke="#9aa5b4" stroke-width="1"/>
+<text x="556" y="87.0" font-size="13" font-weight="600" fill="#1b2430">Agreed exceptions</text>
+<text x="556" y="106.0" font-size="11" fill="#5b6675">audit_config.json: who, why</text>
+<rect x="544" y="208.0" width="190" height="56" rx="8" fill="#f4f7fb" stroke="#9aa5b4" stroke-width="1"/>
+<text x="556" y="231.0" font-size="13" font-weight="600" fill="#1b2430">Previous run</text>
+<text x="556" y="250.0" font-size="11" fill="#5b6675">compare_runs.py: fixed, new</text>
+<rect x="804" y="136.0" width="190" height="56" rx="8" fill="#f4f7fb" stroke="#9aa5b4" stroke-width="1"/>
+<text x="816" y="159.0" font-size="13" font-weight="600" fill="#1b2430">Findings</text>
+<text x="816" y="178.0" font-size="11" fill="#5b6675">severity, evidence, suggested fix</text>
+<rect x="1064" y="136.0" width="190" height="56" rx="8" fill="#f4f7fb" stroke="#2457a6" stroke-width="1.6"/>
+<text x="1076" y="159.0" font-size="13" font-weight="600" fill="#1b2430">Findings workbook</text>
+<text x="1076" y="178.0" font-size="11" fill="#5b6675">Summary and Findings sheets</text>
+<path d="M214,164.0 C249.0,164.0 249.0,164.0 284,164.0" stroke="#9aa5b4" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<path d="M474,164.0 C509.0,164.0 509.0,164.0 544,164.0" stroke="#9aa5b4" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<path d="M734,164.0 C769.0,164.0 769.0,164.0 804,164.0" stroke="#9aa5b4" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<path d="M734,92.0 C769.0,92.0 769.0,164.0 804,164.0" stroke="#9aa5b4" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<path d="M734,236.0 C769.0,236.0 769.0,164.0 804,164.0" stroke="#9aa5b4" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<path d="M994,164.0 C1029.0,164.0 1029.0,164.0 1064,164.0" stroke="#9aa5b4" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<text x="24" y="312" font-size="12" fill="#5b6675">Nothing in the service changes: the audit only reads, with a silent sign-in from a cached token.</text>
+</svg>
