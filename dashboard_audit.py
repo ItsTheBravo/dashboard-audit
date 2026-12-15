@@ -18,6 +18,7 @@ import argparse
 import base64
 import difflib
 import json
+import os
 import re
 import sys
 import time
@@ -652,7 +653,7 @@ class Audit:
     # 8. who can see it
     def access(self):
         users = (self.svc.get(f"{PBI}/groups/{self.ws}/datasets/{self.ds}/users", ok404=True) or {}).get("value", [])
-        internal = ("agency-int.com", "omnicom", "oneomnicom.onmicrosoft.com")
+        internal = tuple(d.strip().lower() for d in os.environ.get("INTERNAL_DOMAINS", "example.com").split(",") if d.strip())
         for u in users:
             ident = str(u.get("identifier", ""))
             external = "#ext#" in ident.lower() or not any(d in ident.lower() for d in internal)
